@@ -61,7 +61,10 @@ npx wrangler secret put TUYA_ACCESS_SECRET
 
 ## Notes
 
-- New projects start on a free **IoT Core** trial. Tuya asks you to renew it every so often
-  (usually a few clicks under **Cloud → Cloud Services**). If the Smart Life tiles stop working
-  some day, check that first.
+- New projects start on a free **IoT Core** trial (the first one lasted about a month). When it
+  runs out, the Smart Life tiles show "IoT Core Service Subscription has expired". To renew:
+  **Cloud → My Services** (or Cloud Services) → **IoT Core** → **Extend Trial Period**, fill in
+  the short form, and pick the longest option (usually 6 months). Approval takes from a few
+  hours to about a day, and the tiles start working again on their own once it's approved.
+  Extend it as soon as the notice appears: Tuya may not restart a trial that has fully lapsed.
 - If the lamp or plugs are renamed in Smart Life, the dashboard may need its config updated to match.
